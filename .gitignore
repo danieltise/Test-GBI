@@ -1,0 +1,95 @@
+# Ignore build files
+bin
+build
+obj
+results
+
+# Ignore visual studio user-specifics
+.vs
+*.csproj.user
+*.userprefs
+
+# Ignore downloaded packages
+packages
+
+# Ignore local tool store
+.tools
+
+# Ignore macOS specific files
+.DS_Store
+Projects/Project.Clim/Features/AccountMaintenance.feature.cs
+Projects/Project.Clim/Features/CloneApplication.feature.cs
+Projects/Project.Clim/Features/CreateNewApplication.feature.cs
+Projects/Project.Clim/Features/CustomerMaintenance.feature.cs
+Projects/Project.Clim/Features/Documents.feature.cs
+Projects/Project.Clim/Features/EditNewApplication.feature.cs
+Projects/Project.Clim/Features/ExitFlow.feature.cs
+Projects/Project.Clim/Features/GDPRFlow.feature.cs
+Projects/Project.Clim/Features/NonKYC.feature.cs
+Projects/Project.Clim/Features/OnboardingFlow.feature.cs
+Projects/Project.Clim/Features/Party.feature.cs
+Projects/Project.Clim/Features/QualityAssuranceFramework.feature.cs
+Projects/Project.Clim/Features/RegulatoryRequirements.feature.cs
+Projects/Project.Clim/Features/ScreeningResults.feature.cs
+Projects/Project.Clim/Features/SwitchApplication.feature.cs
+Projects/Project.Clim/Features/TerminateFlow.feature.cs
+Projects/Project.Ib/Features/ContractsScreen.feature.cs
+Projects/Project.Ib/Features/CreateNewContract.feature.cs
+Projects/Project.Ib/Features/EditContract.feature.cs
+Projects/Project.Ib/Features/EditRequest.feature.cs
+Projects/Project.Ib/Features/RequestsScreen.feature.cs
+Projects/Project.Ib/Features/ViewContract.feature.cs
+Projects/Project.Tom/Features/ChangeRequest.feature.cs
+Projects/Project.Tom/Features/FILimitOrder.feature.cs
+Projects/Project.Tom/Features/FIMarketOrder.feature.cs
+Projects/Project.Tom/Features/FXForward.feature.cs
+Projects/Project.Tom/Features/FXSPLimitOrder.feature.cs
+Projects/Project.Tom/Features/FXSwap.feature.cs
+Projects/Project.Tom/Features/HistorySearch.feature.cs
+Projects/Project.Tom/Features/OptionExercise.feature.cs
+Projects/Project.Tom/Features/RequestRate.feature.cs
+Projects/Project.Tom/Features/RequestRateCM.feature.cs
+Projects/Project.Tom/Features/RequestRateIS.feature.cs
+Projects/Project.Tom/Features/RequestRateTF1.feature.cs
+Projects/Project.Tom/Features/RequestRateTF2.feature.cs
+Projects/Project.Tom/Features/RequestRateTF3.feature.cs
+Projects/Project.Tom/Features/ReverseRequest.feature.cs
+Projects/Project.Pom/Features/Incoming.feature.cs
+Projects/Project.Pom/Features/Outgoing.feature.cs
+Projects/Project.Pom/Features/OutgoingTDDAlerts.feature.cs
+Projects/Project.Pom/Features/OutgoingIBAlerts.feature.cs
+Projects/Project.Pom/Features/OutgoingTRAlerts.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/AmendCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/ApproveCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/BookCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/CancelCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/CommentsOnCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/CorrectionCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/CreateNewCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/DeleteCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/EditCashUtilization.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/FilterRequestsInDashboards.feature.cs
+Projects/Project.Deal/Features/1 Cash Flow/RejectCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/AmendNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/ApproveNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/BookNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/CancelNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/CommentsOnNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/CorrectionNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/CreateNewNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/DeleteNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/EditNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/2 NonCash Flow/RejectNonCashUtilization.feature.cs
+Projects/Project.Deal/Features/3 TradeFinance Flow/CreateNewTradeFinanceUtilization.feature.cs
+Projects/Project.Deal/Features/3 TradeFinance Flow/BookTradeFinanceUtilization.feature.cs
+Projects/Project.Deal/Features/4 Automatic Booking Flow/AutomaticBookCashUtilization.feature.cs
+Projects/Project.Deal/Features/4 Automatic Booking Flow/AutomaticBookNonCashUtilization.feature.cs
+Projects/Project.MORe/Features/8.DuplicateOnboardingFlow.feature.cs
+Projects/Project.MORe/Features/7.TerminateFlow.feature.cs
+Projects/Project.MORe/Features/6.ReviewFlow.feature.cs
+Projects/Project.MORe/Features/5.OnboardingFlow.feature.cs
+Projects/Project.MORe/Features/4.Documents.feature.cs
+Projects/Project.MORe/Features/3.EditNewApplication.feature.cs
+Projects/Project.MORe/Features/2.CreateNewApplication.feature.cs
+Projects/Project.MORe/Features/1.LoginWithDifferentUsersRights.feature.cs
+

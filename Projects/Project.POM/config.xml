@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <BaseUrl xmlns="common">https://gin-tst.outsystemsenterprise.com</BaseUrl>
+  <UnitTestUrl xmlns="common">/POM_API/rest/v1/</UnitTestUrl>
+  <AFASUnitTestUrl xmlns="common">/POM_API/rest/AFAS/</AFASUnitTestUrl>
+  <GBIDirectUnitTestURL xmlns="common">/POM_API/rest/GBIDirect/</GBIDirectUnitTestURL>
+  <MT101UnitTestURL xmlns="common">/POM_API/rest/MT101/</MT101UnitTestURL>
+</Config>

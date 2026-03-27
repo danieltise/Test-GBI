@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <BaseUrl xmlns="common">https://gin-tst.outsystemsenterprise.com</BaseUrl>
+  <UnitTestUrl xmlns="common">/UTF_TOM/rest/TestCase/</UnitTestUrl>
+  <Password xmlns="common">Ab12345678!</Password>
+</Config>

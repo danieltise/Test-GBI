@@ -1,0 +1,12 @@
+{
+  "editor.defaultFormatter": "ms-dotnettools.csdevkit",
+  "[csharp]": {
+    "editor.defaultFormatter": "ms-dotnettools.csharp"
+  },
+  "[cucumber]": {
+    "editor.defaultFormatter": "CucumberOpen.cucumber-official"
+  },
+  "cucumberautocomplete.pages": {
+    "**/feature"
+  }
+}
